@@ -4,8 +4,8 @@
 
 Built for Junction 2027, Problem Statement 2: *The Missing Spare Part*.
 
-- **Live demo:** _add your deployment link here_
-- **Demo video:** _add your video link here_
+- **Live demo:** https://partsetu-axz2.onrender.com
+- **Demo video:** https://youtu.be/6rGT1RUlzrI
 
 ![What was understood and who can help](docs/screenshots/1-understood-and-ranked.jpg)
 
