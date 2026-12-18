@@ -1,0 +1,9 @@
+{
+  "name": "PartSetu",
+  "short_name": "PartSetu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f4f7",
+  "theme_color": "#0e1b2c",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
